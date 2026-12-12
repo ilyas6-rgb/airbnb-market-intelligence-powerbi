@@ -61,4 +61,4 @@ Because the historical review dataset exceeds the `1,048,576`-row spreadsheet ce
 ### Strategic Recommendations
 1. **Expand Multi-Bedroom Supply in High-Engagement Markets:** Target host acquisition for 2-to-4 bedroom entire homes in **Cape Town, Bangkok, and Mexico City**, pairing proven host responsiveness with underpenetrated supply.
 2. **Reduce Host Friction in Rio de Janeiro:** Deploy automated inquiry reminders, calendar-sync nudges, and Instant Book coaching for Rio hosts below 80% responsiveness to lift conversion toward peer-city benchmarks.
-3. **Pair Quality Badges with Review Velocity:** Combine top rating tiers (`91–100`) with sustained review counts in search ranking to distinguish high-turnover, guest-validated stays from newly listed properties.
+3. **Pair Quality Badges with Review Volume:** Combine top rating tiers (`91–100`) with sustained review counts in search ranking to distinguish high-turnover, guest-validated stays from newly listed properties.
