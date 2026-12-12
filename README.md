@@ -14,7 +14,7 @@ To keep this repository lightweight, all downloadable project files, including t
 * **Full Deliverables & Files (Google Drive):** [https://drive.google.com/drive/folders/139pxXJw2AASPA6WxJ2mJJLCX0VbF8leq]
 * **Part 1 — The Technical Workflow behind this Airbnb project (Substack):** [https://ilyasbalogun.substack.com/p/the-technical-workflow-behind-this?utm_source=share&utm_medium=android&r=6lp9v6]
 * **Part 2 — The Insights from ~280,000 Airbnb listings across 10 cities (Substack):** [https://ilyasbalogun.substack.com/p/the-insights-from-280000-airbnb-listings?utm_source=share&utm_medium=android&r=6lp9v6]
-* **Project Summary (LinkedIn):** [Paste your LinkedIn Post Link here]
+* **Project Summary (LinkedIn):** [https://lnkd.in/p/dBKN-J6t]
 
 
 
