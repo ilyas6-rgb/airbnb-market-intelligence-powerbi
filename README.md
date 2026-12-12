@@ -35,8 +35,8 @@ This project answers 10 core business questions across **Paris, New York, Sydney
 Because the historical review dataset exceeds the `1,048,576`-row spreadsheet ceiling, the workflow was built end-to-end with scalable database and BI tools:
 
 * **PowerShell:** Pre-import file profiling (`UTF-8` encoding with BOM, comma delimiters, `CRLF` line endings, and exact raw line counts).
-* **MySQL 8.0:** Text staging (`listings` & `reviews`), primary/foreign key integrity checks, missing-value auditing, date/numeric type casting, February 2021 EUR currency standardization, and SQL-to-BI validation queries.
-* **Power Query (M):** Categorical banding (`bedrooms_group` and `review_score_rating_group`) for clean visual grouping.
+* **MySQL:** Text staging (`listings` & `reviews`), primary/foreign key integrity checks, missing-value auditing, date/numeric type casting, February 2021 EUR currency standardization, and SQL-to-BI validation queries.
+* **Power Query:** Categorical banding (`bedrooms_group` and `review_score_rating_group`) for clean visual grouping.
 * **DAX & Power BI Desktop:** Star-schema modeling (`listings_clean` `1 -> *` `reviews_clean`), organized measure folders, and a 4-page interactive dashboard.
 
 
