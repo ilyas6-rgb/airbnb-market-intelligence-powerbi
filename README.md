@@ -48,6 +48,18 @@ Because the historical review dataset exceeds the `1,048,576`-row spreadsheet ce
 * **Preserving `NULL`s Over Zero-Imputation:** The `113` listings (`0.04%`) with zero or blank nightly prices were retained in supply counts while converted to `NULL` so they would not affect average nightly rates. Unrated listings (`32.68%`) were similarly preserved as `NULL`.
 * **Multi-Currency Standardization (`price_EUR`):** All 9 local currencies were standardized to Euros using documented **February 2021 Google Finance exchange rates** inside `listings_clean`, while keeping native local currencies intact for single-city analysis.
 
+Dashboard Page 1
+<img width="4428" height="2538" alt="PDFReader_Convert_20261212_133906_1" src="https://github.com/user-attachments/assets/023fd440-b00d-4fc0-90a7-515ee0bc8d80" />
+
+Dashboard Page 2
+<img width="4428" height="2538" alt="PDFReader_Convert_20261212_133906_2" src="https://github.com/user-attachments/assets/8676aeb6-b88f-4a37-9ec2-7b7f38cf3948" />
+
+Dashboard Page 
+<img width="4428" height="2538" alt="PDFReader_Convert_20261212_133906_3" src="https://github.com/user-attachments/assets/fc8e2f5a-8d68-45b4-b7aa-8ce4e290e3c5" />
+
+Dashboard Page 4
+<img width="4428" height="2538" alt="PDFReader_Convert_20261212_133906_3" src="https://github.com/user-attachments/assets/62b07dc8-1879-4db9-95ba-a5c187537929" />
+
 
 
 ## Key Findings & Recommendations
